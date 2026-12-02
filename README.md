@@ -98,3 +98,10 @@ Inside the 16 mm thickness of the lapel hub, components are stacked in three the
 * **Acoustic Gateway Routing:**
 1. **Outbound Path (You $\rightarrow$ Listener):** Spectacles `BGT60TR13C` $\rightarrow$ SPI $\rightarrow$ `nRF5340` (FFT + Range-Doppler compression) $\rightarrow$ BLE L2CAP $\rightarrow$ Hub `nRF5340` $\rightarrow$ UART/SPI $\rightarrow$ `SoM NPU` (Radar-Conformer $\rightarrow$ MarianMT $\rightarrow$ Piper TTS) $\rightarrow$ I2S $\rightarrow$ `TAS2563` $\rightarrow$ **28 mm Hub Speaker**.
 2. **Inbound Path (Listener $\rightarrow$ You):** Spectacles `Dual PDM Mics` $\rightarrow$ `nRF5340` (Beamformer + LC3 Encode) $\rightarrow$ BLE CIS $\rightarrow$ Hub `nRF5340` $\rightarrow$ `SoM` (**WebRTC AEC3** subtracts outbound TTS reference $\rightarrow$ Distil-Whisper ASR $\rightarrow$ MarianMT $\rightarrow$ Piper TTS) $\rightarrow$ Hub `nRF5340` (LC3 Encode) $\rightarrow$ BLE CIS $\rightarrow$ Spectacles `nRF5340` $\rightarrow$ I2S $\rightarrow$ **Temple Speakers**.
+
+**List of topics for which Research papers are needed**
+1. Battery management in IoT devices.
+2. Communication protocol for two devices without wires.
+3. Caching algorithms.
+4. Inter-Process Communication in IoT devices.
+5. Race Condition prevention in IoT devices.
